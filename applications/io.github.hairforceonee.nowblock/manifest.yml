@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/HAIRFORCEONEE/busybar-nowblock.git
-    commit_sha: c6185462090694a3926553574ec6663cdbab8140
+    commit_sha: 82a6dbb7afd8386a30af7437d29bae871f620d93
 category: productivity
 short_description: "Your Notion tasks on BUSY Bar with a focus timer: Start and OK log real start and end times, FOCUS or BREAK on the back."
 description: "@CATALOG.md"
