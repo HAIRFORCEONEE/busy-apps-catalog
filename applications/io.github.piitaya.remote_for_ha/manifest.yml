@@ -1,0 +1,36 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/piitaya/busy-bar-remote-for-ha.git
+    commit_sha: cfbacc0c7f9fbd327f56a61d4349266fd79949cb
+category: smart-home
+short_description: Control the Home Assistant devices you use every day with the wheel of your BUSY Bar.
+description: |-
+  ## How it works
+  Choose the Home Assistant entities you use every day and they show up on the bar, sorted by room. Scroll to a light, turn it on and set its brightness, color or white temperature without picking up your phone. It also handles shutters, fans, speakers, thermostats, scenes, scripts and sensors. Icons move while a device works, so you can see the fan spinning or the heating on.
+
+  Shutters and valves act right away, with no confirmation: one press of Start opens, closes or stops the one on screen. That includes garage doors, gates, doors and water or gas valves, so if you don't want one of those on the bar, don't give it the label.
+
+  ## Setup
+  1. In Home Assistant, add a label (for example **BUSY Bar**) to the entities you want on the bar.
+  2. In your Home Assistant profile, under Security, create a long-lived access token.
+  3. In the app's settings on the BUSY Bar, fill in the Home Assistant address (for example http://192.168.1.10:8123), the token and the label name.
+
+  No Home Assistant? A demo home is available from the setup screen.
+
+  The app needs firmware 1.4.1 or later and only talks to your Home Assistant on your local network. It's in English and French.
+
+  Remote for HA is an independent app, not affiliated with or endorsed by Home Assistant or the Open Home Foundation. Open source (MIT).
+changelog: First release.
+screenshots:
+  - screenshots/front-1.png
+  - screenshots/front-2.png
+  - screenshots/front-3.png
+  - screenshots/front-4.png
+  - screenshots/front-5.png
+  - screenshots/front-6.png
+  - screenshots/front-7.png
+  - screenshots/front-8.png
+back_screenshots:
+  - screenshots/back-1.png
+  - screenshots/back-2.png
