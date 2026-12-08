@@ -1,0 +1,36 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/ArthurJamesBarker/busybar-chess-clock.git
+    commit_sha: 6a5b6a2d5ee6c1a93297179e293046521f865be0  # 1.0.0
+category: games
+short_description: A two-player chess clock with increment, a low-time warning and a winner screen.
+description: |
+  A chess clock for two players. White's time is on the left and Black's is on the right, on both the front and the back screen.
+
+  - The player to move is bright; the other is dimmed.
+  - Set the minutes per player and an increment added after each move.
+  - A clock turns red under thirty seconds.
+  - At zero the clock flashes, the status light blinks red, and the back screen shows who won.
+  - Works offline.
+
+  While the app is open, it stays on top of the BUSY session screen.
+
+  Set **Minutes** and **Increment** in the app settings.
+controls:
+  start: "Starts the game, then passes the turn after each move. After a flag, starts a new game."
+  ok: "Pauses or resumes the clocks."
+  back: "Leaves the app."
+  encoder: ""
+changelog: |
+  First release.
+screenshots:
+  - screenshots/1.png
+  - screenshots/2.png
+  - screenshots/3.png
+  - screenshots/4.png
+back_screenshots:
+  - screenshots/back-1.png
+  - screenshots/back-2.png
+  - screenshots/back-3.png
+  - screenshots/back-4.png
