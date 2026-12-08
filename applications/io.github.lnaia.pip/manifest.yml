@@ -1,0 +1,43 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/lnaia/busy-bar-pip.git
+    commit_sha: 943502b56784a56c8e0de03445046f79aa31de7a
+category: clocks
+short_description: A clock with Pip, a small character who keeps you company and reacts to the time of day.
+description: |
+  Pip is a small blue character who lives next to your clock.
+
+  The first time you open the app, a bird flies into the clock, knocks a piece off and leaves an egg behind. Pip hatches from it, picks up the pieces and fixes the clock. After that he stays.
+
+  **His day**
+
+  - He wakes up at 07:00 with a yawn and a stretch, and spends the morning looking after a little garden. It grows, blooms and fades over nine days, then he plants a new one.
+  - He keeps himself busy: a picnic with friends, a frog to chase, a ball game with a bunny, stars to juggle. Sometimes a balloon carries him off the floor, or a cat falls asleep on top of the clock.
+  - He eats with company. Lunch, an afternoon snack and dinner each turn up at a slightly different minute every day, and the guest changes too: a friend, the frog, the bunny, a mouse, a cat. Some afternoons an ice cream cart rolls in.
+  - Every hour he cheers. At 17:00 he throws a party.
+  - At 22:00 he goes to sleep and the clock dims.
+
+  **You and Pip**
+
+  - Press Start and a gift drops from the sky.
+  - Press the wheel and he waves back.
+  - Leave him alone for a couple of hours and he starts looking for you. Come back after a long break and he is glad to see you.
+
+  **Through the year**
+
+  In December he wears something different every day, and on the 25th he is Santa. On New Year's Eve there is a countdown and fireworks. You can switch the season off in the settings.
+
+  Pip never makes a sound, so he will not interrupt a call. Everything runs on the BUSY Bar itself: nothing to install on your computer, no network needed.
+
+  See every scene, and a full day with Pip hour by hour: [lnaia.github.io/busy-bar-pip](https://lnaia.github.io/busy-bar-pip/)
+controls:
+  start: "Drops a gift: a box, an apple or stars. After six hours without a press, Pip welcomes you back first."
+  encoder: "Press the wheel and Pip waves back. Turning it does nothing."
+  back: "Leaves the app."
+changelog: "First version. Pip is born, keeps busy through the day, eats with friends, tends a garden, cheers the hour, throws a party at five, sleeps at night, dresses up in December and celebrates New Year. He looks for you when you are away and welcomes you back."
+screenshots:
+  - screenshots/front-54.png
+  - screenshots/front-55.png
+  - screenshots/front-56.png
+  - screenshots/front-57.png
