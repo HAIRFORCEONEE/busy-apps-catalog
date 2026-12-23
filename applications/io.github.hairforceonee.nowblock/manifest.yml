@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/HAIRFORCEONEE/busybar-nowblock.git
-    commit_sha: 89be9357c5669f075172678c10a5f94911e8987f
+    commit_sha: 43aaf5cb7a0886f962fea729b573e46964b6383c
 category: productivity
 short_description: "A focus timer for your Notion to-do list: work through your day one task at a time, and see how long things really take."
 description: "@CATALOG.md"
